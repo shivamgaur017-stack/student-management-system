@@ -1,0 +1,8 @@
+{
+  "name": "student-management-system",
+  "version": "1.0.0",
+  "description": "Secure student, course, and attendance management dashboard",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "license": "MIT"
+}
